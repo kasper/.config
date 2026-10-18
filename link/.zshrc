@@ -1,6 +1,9 @@
 # Settings
 
+HISTSIZE=5000
+SAVEHIST=5000
 setopt HIST_IGNORE_DUPS
+setopt SHARE_HISTORY
 
 export CLICOLOR=1
 export LSCOLORS=ExGxFxdaCxDaDahbadacec
@@ -18,6 +21,16 @@ compinit
 bashcompinit
 zstyle ':completion:*' list-colors ${(s.:.)LS_COLORS}
 zstyle ':completion:*' menu select
+
+# Key bindings
+
+autoload -Uz up-line-or-beginning-search down-line-or-beginning-search
+zle -N up-line-or-beginning-search
+zle -N down-line-or-beginning-search
+bindkey '^[[A' up-line-or-beginning-search
+bindkey '^[[B' down-line-or-beginning-search
+bindkey '^[OA' up-line-or-beginning-search
+bindkey '^[OB' down-line-or-beginning-search
 
 # Environments
 
