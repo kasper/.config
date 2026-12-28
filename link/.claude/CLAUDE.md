@@ -24,6 +24,7 @@
 ## Git
 
 - Work on the checked-out branch, or the one I name.
+- Create new branches with `git checkout -b <type>/<short-description>`, following Conventional Branch with only the types `feature`, `fix` and `chore`, e.g. `feature/new-feature`, `fix/readme`, `chore/add-something`.
 - Only commit or push when asked.
 - Only sign commits when explicitly asked. Never bypass hooks.
 - Write short, imperative commit messages, e.g. ‘Add Claude Code to .Brewfile’.
