@@ -1,4 +1,5 @@
 brew 'clang-format'
+brew 'gh'
 brew 'git'
 brew 'gnupg'
 brew 'go'
