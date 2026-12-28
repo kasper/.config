@@ -1,3 +1,4 @@
 .DS_Store
 configstore/
+gh/hosts.yml
 node_modules/
